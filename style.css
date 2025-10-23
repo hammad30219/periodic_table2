@@ -1,0 +1,50 @@
+
+    *{
+    margin: 0;
+    padding: 0;
+    color: black;
+
+}
+.h{
+    background-color: rgb(160, 160, 247);
+}
+.a{
+    background-color: maroon;
+}
+.b{
+    background-color: blueviolet;
+}
+.c{
+    background-color: darkgoldenrod;
+}
+.d{
+    background-color: coral;
+}
+.e{
+    background-color: olivedrab;
+}
+.f{
+    background-color: rebeccapurple;
+    
+}
+.g{
+    background-color: brown;
+}
+.i{
+    background-color: orange;
+}
+.j{
+    background-color: greenyellow;
+}
+.k{
+    background-color: orangered;
+}
+
+.m{
+    background-color: rgb(202, 204, 55);
+
+}
+.n{
+    background-color: rgb(51, 255, 0);
+
+}
